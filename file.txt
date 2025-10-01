@@ -2,3 +2,4 @@ Line 1
 New text
 line 3
 
+Line 4 (on master)
