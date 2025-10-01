@@ -1,3 +1,4 @@
 Line 1
 New text
-Line 3 (from master)
+line 3
+
